@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Guía de Estilos y Elementos</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- NAV -->
+    <nav class="nav">
+        <div class="wrap" style="display: flex; align-items: center;">
+            <div class="logo" style="margin-right: auto;">
+                <a href="index.html"><img src="img/logo1.jpg" alt="Logo"></a>
+            </div>
+            <div class="navlinks" style="margin-right: auto;">
+                <a href="index.html">Definición</a>
+                <a href="evolucion.html">Evolución</a>
+                <a href="tipos.html">Tipos</a>
+                <a href="avances.html">Avances</a>
+                <a href="elementos.html" style="color: #fff;">Elementos</a>
+                <a href="estructura.html">Estructura</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BRAND -->
+    <div class="brand">
+        <div class="wrap">
+            <h1>Guía de Estilos UI</h1>
+            <div class="subtitle">
+                <span class="line"></span>
+                <span>Elementos y Componentes</span>
+                <span class="line"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+        <div class="wrap grid">
+
+            <!-- LEFT -->
+            <div class="leftcol">
+
+                <div class="box post">
+                    <div class="posthead">
+                        <div class="title">
+                            <h2>Tipografía</h2>
+                        </div>
+                    </div>
+
+                    <div class="text">
+                        <h1>Encabezado H1</h1>
+                        <h2>Encabezado H2</h2>
+                        <h3>Encabezado H3</h3>
+                        <h4>Encabezado H4</h4>
+                        <h5>Encabezado H5</h5>
+                        <h6>Encabezado H6</h6>
+
+                        <p>Este es un párrafo de texto normal. La tecnología avanza a pasos agigantados y es fundamental
+                            tener un diseño consistente. <strong>Texto en negrita (strong)</strong> para resaltar ideas
+                            importantes. <em>Texto en cursiva (em)</em> para énfasis sutil. <a href="#">Esto es un
+                                enlace</a> dentro del texto.</p>
+
+                        <p class="small">Este es un texto pequeño con la clase .small</p>
+                        <p class="italic">Este es un modelo de texto itálico con la clase .italic</p>
+
+                        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+
+                        <h3>Listas</h3>
+                        <p>Lista desordenada estándar:</p>
+                        <ul>
+                            <li>Elemento de lista uno</li>
+                            <li>Elemento de lista dos</li>
+                            <li>Elemento de lista tres con <strong>negrita</strong></li>
+                        </ul>
+
+                        <p>Lista ordenada:</p>
+                        <ol>
+                            <li>Primer paso</li>
+                            <li>Segundo paso</li>
+                            <li>Tercer paso</li>
+                        </ol>
+
+                        <p>Lista de categorías (Estilo Sidebar):</p>
+                        <ul class="cats">
+                            <li><span>Categoría Uno</span> <small>(12)</small></li>
+                            <li><span>Categoría Dos</span> <small>(5)</small></li>
+                            <li><span>Categoría Tres</span> <small>(8)</small></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="box post" style="margin-top: 28px;">
+                    <div class="posthead">
+                        <div class="title">
+                            <h2>Botones y UI</h2>
+                        </div>
+                    </div>
+
+                    <div class="text">
+                        <h3>Botones</h3>
+                        <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 20px;">
+                            <button class="btn">Botón Default</button>
+                            <button class="btn primary">Botón Primario</button>
+                            <button class="btn dark">Botón Dark</button>
+                            <a class="btn" href="#">Enlace como Botón</a>
+                        </div>
+
+                        <h3>Etiquetas (Tags)</h3>
+                        <div class="tags">
+                            <a class="tagbtn" href="#">Tecnología</a>
+                            <a class="tagbtn" href="#">Diseño</a>
+                            <a class="tagbtn" href="#">Innovación</a>
+                        </div>
+
+                        <h3 style="margin-top: 20px;">Nube de Etiquetas (Estilo Pill)</h3>
+                        <div class="tagcloud">
+                            <a class="tagpill" href="#">HTML</a>
+                            <a class="tagpill" href="#">CSS</a>
+                            <a class="tagpill" href="#">JavaScript</a>
+                            <a class="tagpill" href="#">UI/UX</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="box post" style="margin-top: 28px;">
+                    <div class="posthead">
+                        <div class="title">
+                            <h2>Imágenes y Figuras</h2>
+                        </div>
+                    </div>
+
+                    <div class="text">
+                        <figure>
+                            <img src="https://picsum.photos/800/400" alt="Imagen de ejemplo"
+                                style="margin-bottom: 8px;">
+                            <figcaption class="small italic">
+                                Fuente: <a href="#" target="_blank">Banco de Imágenes (Ejemplo de Figcaption)</a>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="box section">
+                    <div class="sectitle">Formularios</div>
+                    <form class="form" action="#" method="post">
+                        <textarea rows="3" placeholder="Ejemplo de Textarea"></textarea>
+
+                        <div class="formrow">
+                            <input type="text" placeholder="Input de Texto" />
+                            <input type="email" placeholder="Input de Email" />
+                            <input type="text" placeholder="Otro campo" />
+                        </div>
+
+                        <button class="btn primary" type="submit" style="margin-top: 15px;">Enviar Formulario</button>
+                    </form>
+                </div>
+
+                <div class="box section">
+                    <div class="sectitle">Cards / Artículos Relacionados</div>
+
+                    <div class="related">
+                        <div class="relcard">
+                            <img alt="Ejemplo 1" src="https://picsum.photos/300/200?random=1" />
+                            <h4>Título del Artículo Relacionado Uno</h4>
+                            <div class="reldate">Feb 18</div>
+                        </div>
+
+                        <div class="relcard">
+                            <img alt="Ejemplo 2" src="https://picsum.photos/300/200?random=2" />
+                            <h4>Título del Artículo Relacionado Dos</h4>
+                            <div class="reldate">Feb 18</div>
+                        </div>
+
+                        <div class="relcard">
+                            <img alt="Ejemplo 3" src="https://picsum.photos/300/200?random=3" />
+                            <h4>Título del Artículo Relacionado Tres</h4>
+                            <div class="reldate">Feb 18</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT (SIDEBAR) -->
+            <div class="rightcol">
+
+                <div class="box side">
+                    <div class="sectitle">Reflexión / Citas</div>
+
+                    <p class="italic">
+                        "El diseño no es solo lo que se ve y se siente. El diseño es cómo funciona."
+                    </p>
+                    <a class="btn" href="#">Steve Jobs</a>
+                </div>
+
+                <div class="box side">
+                    <div class="sectitle">Sidebar con Lista</div>
+                    <ul class="cats">
+                        <li><a href="#">Opción de Menú 1</a></li>
+                        <li><a href="#">Opción de Menú 2</a></li>
+                        <li><a href="#">Opción de Menú 3</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="wrap foot align-center">
+            <p>&copy; 2026 Guía de Elementos - Contacto: ejemplo@email.com</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
